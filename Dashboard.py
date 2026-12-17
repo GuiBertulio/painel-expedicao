@@ -245,7 +245,7 @@ USUARIOS = {
     "nilo": {"senha": "esp#26", "perfil": "Gerente", "turno_acesso": "Todos"},
     "mauricio": {"senha": "Mau@26TAF", "perfil": "Lider", "turno_acesso": "T3"},
     "gabriel": {"senha": "ana#26", "perfil": "Gerente", "turno_acesso": ["T1", "T2"]},
-    "flamarion": {"senha": "sub#26", "perfil": "Líder", "turno_acesso": ["T1", "T2"]},
+    "flamarion": {"senha": "sub#26", "perfil": "Gerente", "turno_acesso": "Todos"},
     "guilherme": {"senha": "estag#26", "perfil": "Gerente", "turno_acesso": "Todos"},
     "adriano": {"senha": "Adriano@26TAF", "perfil": "Líder", "turno_acesso": "T1"},
     "luciano": {"senha": "Luciano@26TAF", "perfil": "Líder", "turno_acesso": "T1"},
